@@ -1,5 +1,14 @@
 # @cryptoapis-io/mcp-broadcast
 
+## 0.6.1
+
+### Patch Changes
+
+- Updated dependencies [477b166]
+- Updated dependencies [477b166]
+- Updated dependencies [477b166]
+  - @cryptoapis-io/mcp-shared@0.6.0
+
 ## 0.6.0
 
 ### Minor Changes
@@ -36,7 +45,7 @@
 
 ### Minor Changes
 
-- 068b206: Add xrp, solana, and tezos to `broadcast_signed_transaction`'s supported blockchains (BL-0196) — the spec's `/broadcast-transactions/{blockchain}/{network}` enum has 18 chains, only 15 were wired.
+- 068b206: Add xrp, solana, and tezos to `broadcast_signed_transaction`'s supported blockchains — the spec's `/broadcast-transactions/{blockchain}/{network}` enum has 18 chains, only 15 were wired.
 
   Also fixed the per-blockchain credit costs in this tool, which were stale for every chain (e.g. ethereum was hardcoded at 120 credits; the live API charges 50, matching the spec's `x-blockchain-specific-cost` field — verified against real API calls for several chains).
 
